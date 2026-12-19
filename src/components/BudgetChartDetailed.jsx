@@ -24,7 +24,7 @@ const CustomTooltip = ({ active, payload, label }) => {
     return null;
 };
 
-export default function BudgetChart({ data, onYearClick, selectedYear }) {
+export default function BudgetChartDetailed({ data, onYearClick, selectedYear }) {
     // Map data to display format
     const chartData = data.map(item => ({
         name: item.year.toString(),
