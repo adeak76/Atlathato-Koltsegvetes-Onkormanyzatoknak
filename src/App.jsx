@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { fetchAndParseData } from './utils/excelParser';
 import StatCards from './components/StatCards';
 import BudgetChart from './components/BudgetChart';
+import BudgetChartDetailed from './components/BudgetChartDetailed';
 import CategoryBreakdown from './components/CategoryBreakdown';
 import KeyIndicators from './components/KeyIndicators';
 import PlannedInvestments from './components/PlannedInvestments';
@@ -106,6 +107,8 @@ function App() {
         {show('kiadasMegoszlas') && <CategoryBreakdown data={selectedData} type="expense" />}
       </div>
 
+      <BudgetChartDetailed data={data} selectedYear={selectedYear} onYearClick={setSelectedYear} />
+      
       {show('koltsegvetesiKisokos') && <BudgetExplanation />}
 
       <footer style={{ marginTop: '2rem', padding: '2rem', background: 'var(--surface)', borderRadius: 'var(--border-radius-lg)', border: '1px solid var(--glass-border)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem', color: 'var(--text-muted)' }}>
