@@ -123,7 +123,7 @@ function App() {
         </div>
         <div style={{ width: '100%', maxWidth: '600px', borderTop: '1px solid rgba(0,0,0,0.1)', margin: '0.5rem 0' }}></div>
         <p style={{ fontSize: '0.85rem', textAlign: 'center', opacity: 0.8 }}>
-          A {config.alapEv - 1}. év előtti adatok tényadatok (Zárszámadás), a {config.alapEv}. évi adatok a tervezet (Eredeti Előirányzat) alapján jelennek meg.
+          A {config.alapEv - 1}. évi és azt megelőző évek adatai tényadatok (Zárszámadás), a {config.alapEv}. évi adatok a tervezet (Eredeti Előirányzat) alapján jelennek meg.
         </p>
       </footer>
     </div>
