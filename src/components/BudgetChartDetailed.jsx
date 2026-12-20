@@ -62,6 +62,18 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                                 <stop offset="5%" stopColor="var(--accent-expense)" stopOpacity={0.8} />
                                 <stop offset="95%" stopColor="var(--accent-expense)" stopOpacity={0} />
                             </linearGradient>
+                             <linearGradient id="colorKiad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="5%" stopColor="var(--accent-szemelyi)" stopOpacity={0.8} />
+                                <stop offset="95%" stopColor="var(--accent-szemelyi)" stopOpacity={0} />
+                            </linearGradient>
+                             <linearGradient id="colorKiad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="5%" stopColor="var(--accent-egyebkiadas)" stopOpacity={0.8} />
+                                <stop offset="95%" stopColor="var(--accent-egyebkiadas)" stopOpacity={0} />
+                            </linearGradient>
+                             <linearGradient id="colorKiad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="5%" stopColor="var(--accent-penzbenijuttatas)" stopOpacity={0.8} />
+                                <stop offset="95%" stopColor="var(--accent-penzbenijuttatas)" stopOpacity={0} />
+                            </linearGradient>
                         </defs>
                         <CartesianGrid strokeDasharray="3 3" stroke="rgba(0,0,0,0.08)" vertical={false} />
                         <XAxis
