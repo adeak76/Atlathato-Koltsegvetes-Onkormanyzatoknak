@@ -98,56 +98,46 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Személyi jellegű"
-                            //stroke="var(--accent-SzemelyiJellegu)"
-                            stroke="#000000"
+                            stroke="var(--accent-SzemelyiJellegu)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            //fill="url(#colorSzemelyiJellegu)"
-                            fill="#F87171"
+                            fill="url(#colorSzemelyiJellegu)"
                             activeDot={{ r: 8, fill: 'var(--accent-SzemelyiJellegu)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
                             dataKey="Dologi (közüzemi)"
-                            //stroke="var(--accent-DologiKozuzemi)"
-                            stroke="#000000"
+                            stroke="var(--accent-DologiKozuzemi)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            //fill="url(#colorDologiKozuzemi)"
-                            fill="#7F1D1D"
-                            activeDot={{ r: 8, fill: 'var(--accent-DologiKozuzemi)', stroke: '#EF4444', strokeWidth: 2 }}
+                            fill="url(#colorDologiKozuzemi)"
+                            activeDot={{ r: 8, fill: 'var(--accent-DologiKozuzemi)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
                             dataKey="Dologi (fenntartási)"
-                            //stroke="var(--accent-DologiFenntartasi)"
-                            stroke="#000000"
+                            stroke="var(--accent-DologiFenntartasi)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            //fill="url(#colorDologiFenntartasi)"
-                            fill="#B91C1C"
+                            fill="url(#colorDologiFenntartasi)"
                             activeDot={{ r: 8, fill: 'var(--accent-DologiFenntartasi)', stroke: '#DC2626', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
                             dataKey="Pénzbeni juttatás"
-                            //stroke="var(--accent-PenzbeniJuttatas)"
-                            stroke="#000000"
+                            stroke="var(--accent-PenzbeniJuttatas)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            //fill="url(#colorPenzbeniJuttatas)"
-                            fill="#DC2626"
+                            fill="url(#colorPenzbeniJuttatas)"
                             activeDot={{ r: 8, fill: 'var(--accent-PenzbeniJuttatas)', stroke: '#B91C1C', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
                             dataKey="Egyéb kiadás"
-                            //stroke="var(--accent-EgyebKiadas)"
-                            stroke="#000000"
+                            stroke="var(--accent-EgyebKiadas)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            //fill="url(#colorEgyebKiadas)"
-                            fill="#EF4444"
+                            fill="url(#colorEgyebKiadas)"
                             activeDot={{ r: 8, fill: 'var(--accent-EgyebKiadas)', stroke: '#7F1D1D', strokeWidth: 2 }}
                         />
                                           
