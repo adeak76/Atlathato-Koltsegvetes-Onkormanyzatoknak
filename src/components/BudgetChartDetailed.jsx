@@ -99,11 +99,11 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Infláció"
-                            stroke="var(--accent-income)"
+                            stroke="var(--accent-inflacio)"
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-income)', stroke: '#ffffff', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-inflacio)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                     </AreaChart>
                 </ResponsiveContainer>
