@@ -83,10 +83,10 @@ export const fetchAndParseData = async () => {
             const bevM              = bevRow[7];  // H: Működési bevétel
             const bevA              = bevRow[8];  // I: Működési átvett pénzeszközök
             const bevIfa            = bevRow[9];  // J: Iparűzési adó
-            const bevFelhalmozasiSzumma     = bevRow[10];  // K: Felhalmozási bevételek
-            const bevFelhalmozasiAHT        = bevRow[11];  // L: Felhalmozási ÁHT-on belülről
-            const bevVagyonEladasa          = bevRow[12];  // M: Saját vagyon értékesítése
-            const bevFelhalmozasiAtvettPE   = bevRow[13];  // N: Felhalmozási átvett pénzeszközök
+            const bevFelhalmozasiTotal     = bevRow[10];  // K: Felhalmozási bevételek
+            const bevFelhalmozasiAHT       = bevRow[11];  // L: Felhalmozási ÁHT-on belülről
+            const bevVagyonEladasa         = bevRow[12];  // M: Saját vagyon értékesítése
+            const bevFelhalmozasiAtvettPE  = bevRow[13];  // N: Felhalmozási átvett pénzeszközök
 
             // Kiadások — egyszerű, egymás utáni oszlopok (B-től Q-ig)
             const kiadO            = kiadRow[1];  // B: Összes kiadás
@@ -97,7 +97,7 @@ export const fetchAndParseData = async () => {
             const kiadE            = kiadRow[6];  // G: Egyéb kiadás
             const kiadSzolidaritas = kiadRow[7];  // H: Szolidaritási hozzájárulás
             const kiadKOH          = kiadRow[8];  // I: Közös Önkormányzati Hivatal
-            const kiadFelhalmozasiSzumma    = kiadRow[9];  // J: Felhalmozási kiadások
+            const kiadFelhalmozasiTotal     = kiadRow[9];  // J: Felhalmozási kiadások
             const kiadFelhalmozasiBeruhazas = kiadRow[10];  // K: Beruházások
             const kiadFelhalmozasiFelujitas = kiadRow[11];  // L: Felújítások
             const kiadFelhalmozasiEgyeb     = kiadRow[12];  // M: Felhalmozási - Egyéb
@@ -120,7 +120,7 @@ export const fetchAndParseData = async () => {
                     allam: parseValue(bevAllam),
                     sajat: parseValue(bevK) + parseValue(bevM) + parseValue(bevA),
                     ifa: parseValue(bevIfa),
-                    FelhalmozasiSzumma: parseValue(bevFelhalmozasiSzumma),
+                    FelhalmozasiTotal: parseValue(bevFelhalmozasiTotal),
                     FelhalmozasiAHT: parseValue(bevFelhalmozasiAHT),
                     FelhalmozasiAtvettPE: parseValue(bevFelhalmozasiAtvettPE),
                     VagyonEladasa: parseValue(bevVagyonEladasa)
@@ -134,8 +134,8 @@ export const fetchAndParseData = async () => {
                     egyeb: parseValue(kiadE),
                     szolidaritas: parseValue(kiadSzolidaritas),
                     koh: parseValue(kiadKOH),
-                    FelhalmozasiSzumma: parseValue(kiadFelhalmozasiSzumma),
-                    // FelhalmozasiSzumma: parseValue(kiadFelhalmozasiBeruhazas) + parseValue(kiadFelhalmozasiFelujitas) + parseValue(kiadFelhalmozasiEgyeb),
+                    FelhalmozasiTotal: parseValue(kiadFelhalmozasiTotal),
+                    // FelhalmozasiTotal: parseValue(kiadFelhalmozasiBeruhazas) + parseValue(kiadFelhalmozasiFelujitas) + parseValue(kiadFelhalmozasiEgyeb),
                     FelhalmozasiBeruhazas: parseValue(kiadFelhalmozasiBeruhazas),
                     FelhalmozasiFelujitas: parseValue(kiadFelhalmozasiFelujitas),
                     FelhalmozasiEgyeb: parseValue(kiadFelhalmozasiEgyeb),
