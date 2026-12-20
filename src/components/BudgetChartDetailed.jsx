@@ -58,7 +58,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                                 <stop offset="5%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0.8} />
                                 <stop offset="95%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0} />
                             </linearGradient>
-                            <linearGradient id="colorKiad" x1="0" y1="0" x2="0" y2="1">
+                            <linearGradient id="colorDologiFenntartasi" x1="0" y1="0" x2="0" y2="1">
                                 <stop offset="5%" stopColor="var(--accent-DologiFenntartasi)" stopOpacity={0.8} />
                                 <stop offset="95%" stopColor="var(--accent-DologiFenntartasi)" stopOpacity={0} />
                             </linearGradient>
