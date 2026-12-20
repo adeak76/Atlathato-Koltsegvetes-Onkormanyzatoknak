@@ -28,12 +28,12 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
     // Map data to display format
     const chartData = data.map(item => ({
         name: item.year.toString(),
-        "Közüzemi": item.expense.total,
-        "Fenntartási": item.income.total,
+        "Közüzemi": item.expense.DologiKozuzemi,
+        "Fenntartási": item.expense.DologiFenntartasi,
         Egyenleg: item.balance,
         isPlan: item.isPlan,
         year: item.year,
-        //Inflacio : item.InflacioKummulalt
+        "Inflació" : item.InflacioKummulalt
     }));
 
     return (
@@ -80,7 +80,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
 
                         <Area
                             type="monotone"
-                            dataKey="Működési Bevétel"
+                            dataKey="Közüzemi"
                             stroke="var(--accent-income)"
                             strokeWidth={3}
                             fillOpacity={1}
@@ -89,12 +89,21 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         />
                         <Area
                             type="monotone"
-                            dataKey="Működési Kiadás"
+                            dataKey="Fenntartási"
                             stroke="var(--accent-expense)"
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorKiad)"
                             activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
+                        />
+                        <Area
+                            type="monotone"
+                            dataKey="Infláció"
+                            stroke="var(--accent-income)"
+                            strokeWidth={3}
+                            fillOpacity={1}
+                            fill="url(#colorBev)"
+                            activeDot={{ r: 8, fill: 'var(--accent-income)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                     </AreaChart>
                 </ResponsiveContainer>
