@@ -103,7 +103,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             fillOpacity={1}
                             fill="url(#colorSzemelyiJellegu)"
                             //activeDot={{ r: 8, fill: 'var(--accent-SzemelyiJellegu)', stroke: '#ffffff', strokeWidth: 2 }}
-                             activeDot={{ r: 8, fill: 'var(--accent-SzemelyiJellegu)', stroke: '#F87171', strokeWidth: 2 }}
+                             activeDot={{ r: 8, fill: '#F87171', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
