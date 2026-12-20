@@ -28,7 +28,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
     // Map data to display format
     const chartData = data.map(item => ({
         name: item.year.toString(),
-        "Személyi jellegű": item.expense.szemelyi + item.expense.jarulek + item.expense.koh,
+        "Személyi jellegű": item.expense.szemelyi + item.expense.koh,
         "Dologi (közüzemi)": item.expense.DologiKozuzemi,
         "Dologi (fenntartási)": item.expense.DologiFenntartasi,
         "Pénzbeni juttatás": item.expense.penzbeni,
