@@ -54,9 +54,9 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         }}
                     >
                         <defs>
-                            <linearGradient id="colorBev" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="5%" stopColor="var(--accent-income)" stopOpacity={0.8} />
-                                <stop offset="95%" stopColor="var(--accent-income)" stopOpacity={0} />
+                            <linearGradient id="colorDologiKozuzemi" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="5%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0.8} />
+                                <stop offset="95%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0} />
                             </linearGradient>
                             <linearGradient id="colorKiad" x1="0" y1="0" x2="0" y2="1">
                                 <stop offset="5%" stopColor="var(--accent-expense)" stopOpacity={0.8} />
@@ -84,11 +84,11 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Dologi (közüzemi)"
-                            stroke="var(--accent-income)"
+                            stroke="var(--accent-DologiKozuzemi)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-income)', stroke: '#ffffff', strokeWidth: 2 }}
+                            fill="url(#colorDologiKozuzemi)"
+                            activeDot={{ r: 8, fill: 'var(--accent-DologiKozuzemi)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
