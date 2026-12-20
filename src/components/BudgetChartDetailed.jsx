@@ -28,8 +28,11 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
     // Map data to display format
     const chartData = data.map(item => ({
         name: item.year.toString(),
+        "Személyi jellegű": item.expense.DologiFenntartasi,
         "Dologi (közüzemi)": item.expense.DologiKozuzemi,
         "Dologi (fenntartási)": item.expense.DologiFenntartasi,
+        "Pénzbeni juttatás": item.expense.DologiFenntartasi,
+        "Egyéb kiadás": item.expense.DologiFenntartasi,
         Egyenleg: item.balance,
         isPlan: item.isPlan,
         year: item.year,
@@ -96,15 +99,6 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             fill="url(#colorKiad)"
                             activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
-                        //<Area
-                        //    type="monotone"
-                        //    dataKey="Infláció"
-                        //    stroke="var(--accent-inflacio)"
-                        //    strokeWidth={3}
-                        //    fillOpacity={1}
-                        //    fill="url(#colorBev)"
-                        //    activeDot={{ r: 8, fill: 'var(--accent-inflacio)', stroke: '#ffffff', strokeWidth: 2 }}
-                        ///>
                     </AreaChart>
                 </ResponsiveContainer>
             </div>
