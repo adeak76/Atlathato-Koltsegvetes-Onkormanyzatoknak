@@ -84,7 +84,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Személyi jellegű"
-                            stroke="var(--accent-szemelyi)"
+                            stroke="var(--accent-expense)"
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorBev)"
@@ -93,7 +93,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Dologi (közüzemi)"
-                            stroke="var(--accent-dologikozuzemi)"
+                            stroke="var(--accent-income)"
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorBev)"
