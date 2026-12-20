@@ -120,7 +120,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorDologiFenntartasi)"
-                            activeDot={{ r: 8, fill: 'var(--accent-DologiFenntartasi)', stroke: '#DC2626', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-DologiFenntartasi)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
@@ -129,7 +129,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorPenzbeniJuttatas)"
-                            activeDot={{ r: 8, fill: 'var(--accent-PenzbeniJuttatas)', stroke: '#B91C1C', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-PenzbeniJuttatas)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
@@ -138,7 +138,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorEgyebKiadas)"
-                            activeDot={{ r: 8, fill: 'var(--accent-EgyebKiadas)', stroke: '#7F1D1D', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-EgyebKiadas)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                                           
                     </AreaChart>
