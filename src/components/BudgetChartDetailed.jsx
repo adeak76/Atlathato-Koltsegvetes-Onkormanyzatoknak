@@ -28,12 +28,12 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
     // Map data to display format
     const chartData = data.map(item => ({
         name: item.year.toString(),
-        "Közüzemi": item.expense.DologiKozuzemi,
-        "Fenntartási": item.expense.DologiFenntartasi,
+        "Dologi (közüzemi)": item.expense.DologiKozuzemi,
+        "Dologi (fenntartási)": item.expense.DologiFenntartasi,
         Egyenleg: item.balance,
         isPlan: item.isPlan,
         year: item.year,
-        "Inflació" : item.InflacioKummulalt
+        "Infláció" : item.InflacioKummulalt
     }));
 
     return (
@@ -80,7 +80,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
 
                         <Area
                             type="monotone"
-                            dataKey="Közüzemi"
+                            dataKey="Dologi (közüzemi)"
                             stroke="var(--accent-income)"
                             strokeWidth={3}
                             fillOpacity={1}
@@ -89,7 +89,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         />
                         <Area
                             type="monotone"
-                            dataKey="Fenntartási"
+                            dataKey="Dologi (fenntartási)"
                             stroke="var(--accent-expense)"
                             strokeWidth={3}
                             fillOpacity={1}
