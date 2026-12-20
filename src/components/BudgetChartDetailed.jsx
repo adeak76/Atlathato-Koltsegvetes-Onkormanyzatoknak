@@ -83,15 +83,6 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
 
                         <Area
                             type="monotone"
-                            dataKey="Személyi jellegű"
-                            stroke="var(--accent-expense)"
-                            strokeWidth={3}
-                            fillOpacity={1}
-                            fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
-                        />   
-                        <Area
-                            type="monotone"
                             dataKey="Dologi (közüzemi)"
                             stroke="var(--accent-income)"
                             strokeWidth={3}
@@ -102,30 +93,13 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Dologi (fenntartási)"
-                            stroke="var(--accent-dologifenntartasi)"
+                            stroke="var(--accent-income)"
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorKiad)"
-                            activeDot={{ r: 8, fill: 'var(--accent-dologifenntartasi)', stroke: '#ffffff', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-income)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
-                        <Area
-                            type="monotone"
-                            dataKey="Pénzbeni juttatás"
-                            stroke="var(--accent-penzbenijuttatas)"
-                            strokeWidth={3}
-                            fillOpacity={1}
-                            fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-penzbenijuttatas)', stroke: '#ffffff', strokeWidth: 2 }}
-                        />
-                        <Area
-                            type="monotone"
-                            dataKey="Egyéb kiadás"
-                            stroke="var(--accent-egyebkiadas)"
-                            strokeWidth={3}
-                            fillOpacity={1}
-                            fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-egyebkiadas)', stroke: '#ffffff', strokeWidth: 2 }}
-                        />
+                                                
                     </AreaChart>
                 </ResponsiveContainer>
             </div>
