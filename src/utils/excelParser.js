@@ -73,7 +73,7 @@ export const fetchAndParseData = async () => {
 
             const isPlan = year === config.alapEv;
 
-            // Bevételek — egyszerű, egymás utáni oszlopok (B-tól I-ig)
+            // Bevételek — egyszerű, egymás utáni oszlopok (B-től N-ig)
             const bevO              = bevRow[1];  // B: Összes bevétel
             const bevAllam          = bevRow[2];  // C: Állami támogatás
             const bevK              = bevRow[3];  // D: Közhatalmi bevétel
@@ -83,12 +83,12 @@ export const fetchAndParseData = async () => {
             const bevM              = bevRow[7];  // H: Működési bevétel
             const bevA              = bevRow[8];  // I: Működési átvett pénzeszközök
             const bevIfa            = bevRow[9];  // J: Iparűzési adó
-            const bevFelhSzum       = bevRow[10];  // K: Felhalmozási bevételek
-            const bevFelhAHT        = bevRow[11];  // L: Felhalmozási ÁHT-on belülről
-            const bevVagyonEladas   = bevRow[12];  // M: Saját vagyon értékesítése
-            const bevFelhAtvettPE   = bevRow[13];  // N: Felhalmozási átvett pénzeszközök
+            const bevFelhalmozasiSzumma     = bevRow[10];  // K: Felhalmozási bevételek
+            const bevFelhalmozasiAHT        = bevRow[11];  // L: Felhalmozási ÁHT-on belülről
+            const bevVagyonEladasa          = bevRow[12];  // M: Saját vagyon értékesítése
+            const bevFelhalmozasiAtvettPE   = bevRow[13];  // N: Felhalmozási átvett pénzeszközök
 
-            // Kiadások — egyszerű, egymás utáni oszlopok (B-tól H-ig)
+            // Kiadások — egyszerű, egymás utáni oszlopok (B-től Q-ig)
             const kiadO            = kiadRow[1];  // B: Összes kiadás
             const kiadSz           = kiadRow[2];  // C: Személyi jellegű
             const kiadJ            = kiadRow[3];  // D: Munkaadói járulék
@@ -97,6 +97,14 @@ export const fetchAndParseData = async () => {
             const kiadE            = kiadRow[6];  // G: Egyéb kiadás
             const kiadSzolidaritas = kiadRow[7];  // H: Szolidaritási hozzájárulás
             const kiadKOH          = kiadRow[8];  // I: Közös Önkormányzati Hivatal
+            const kiadFelhalmozasiSzumma    = kiadRow[9];  // J: Felhalmozási kiadások
+            const kiadFelhalmozasiBeruhazas = kiadRow[10];  // K: Beruházások
+            const kiadFelhalmozasiFelujitas = kiadRow[11];  // L: Felújítások
+            const kiadFelhalmozasiEgyeb     = kiadRow[12];  // M: Felhalmozási - Egyéb
+            const kiadDologiKozuzemi        = kiadRow[13];  // N: Dologi - közüzemi
+            const kiadDologiFenntartasi     = kiadRow[14];  // O: Dologi - fenntartási
+            const InflacioEves           = kiadRow[15];  // P: Infláció (éves)
+            const InflacioKummulalt         = kiadRow[16];  // Q: Infláció (kummulált)
 
             results.push({
                 year,
@@ -111,7 +119,11 @@ export const fetchAndParseData = async () => {
                     atvett: parseValue(bevA),
                     allam: parseValue(bevAllam),
                     sajat: parseValue(bevK) + parseValue(bevM) + parseValue(bevA),
-                    ifa: parseValue(bevIfa)
+                    ifa: parseValue(bevIfa),
+                    FelhalmozasiSzumma: parseValue(bevFelhalmozasiSzumma),
+                    FelhalmozasiAHT: parseValue(bevFelhalmozasiAHT),
+                    FelhalmozasiAtvettPE: parseValue(bevFelhalmozasiAtvettPE),
+                    VagyonEladasa: parseValue(bevVagyonEladasa)
                 },
                 expense: {
                     total: parseValue(kiadO),
@@ -121,8 +133,17 @@ export const fetchAndParseData = async () => {
                     penzbeni: parseValue(kiadP),
                     egyeb: parseValue(kiadE),
                     szolidaritas: parseValue(kiadSzolidaritas),
-                    koh: parseValue(kiadKOH)
+                    koh: parseValue(kiadKOH),
+                    FelhalmozasiSzumma: parseValue(kiadFelhalmozasiSzumma),
+                    // FelhalmozasiSzumma: parseValue(kiadFelhalmozasiBeruhazas) + parseValue(kiadFelhalmozasiFelujitas) + parseValue(kiadFelhalmozasiEgyeb),
+                    FelhalmozasiBeruhazas: parseValue(kiadFelhalmozasiBeruhazas),
+                    FelhalmozasiFelujitas: parseValue(kiadFelhalmozasiFelujitas),
+                    FelhalmozasiEgyeb: parseValue(kiadFelhalmozasiEgyeb),
+                    DologiKozuzemi: parseValue(kiadDologiKozuzemi),
+                    DologiFenntartasi: parseValue(kiadDologiFenntartasi)
                 },
+                InflacioEves: parseValue(InflacioEves),
+                InflacioKummulalt: parseValue(InflacioKummulalt),
                 balance: parseValue(bevO) - parseValue(kiadO)
             });
         }
