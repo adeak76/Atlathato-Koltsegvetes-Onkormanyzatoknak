@@ -87,7 +87,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             tick={{ fill: 'var(--text-muted)' }}
                             tickLine={false}
                             axisLine={false}
-                            tickFormatter={(value) => `${(value / 1e6).toFixed(0) - 5 * 1e6} millió`}
+                            tickFormatter={(value) => `${(value / 1e6).toFixed(0)} millió`}
                             width={65}
                         />
                         <Tooltip content={<CustomTooltip />} cursor={{ stroke: 'rgba(0,0,0,0.15)', strokeWidth: 1, strokeDasharray: '5 5' }} />
