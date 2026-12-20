@@ -111,7 +111,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             stroke="var(--accent-DologiKozuzemi)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorDologiKozuzemi)"
+                            //fill="url(#colorDologiKozuzemi)"
+                            fill="#DC2626"
                             activeDot={{ r: 8, fill: 'var(--accent-DologiKozuzemi)', stroke: '#EF4444', strokeWidth: 2 }}
                         />
                         <Area
@@ -120,7 +121,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             stroke="var(--accent-DologiFenntartasi)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorDologiFenntartasi)"
+                            //fill="url(#colorDologiFenntartasi)"
+                            fill="#B91C1C"
                             activeDot={{ r: 8, fill: 'var(--accent-DologiFenntartasi)', stroke: '#DC2626', strokeWidth: 2 }}
                         />
                         <Area
@@ -129,7 +131,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             stroke="var(--accent-PenzbeniJuttatas)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorPenzbeniJuttatas)"
+                            //fill="url(#colorPenzbeniJuttatas)"
+                            fill="#7F1D1D"
                             activeDot={{ r: 8, fill: 'var(--accent-PenzbeniJuttatas)', stroke: '#B91C1C', strokeWidth: 2 }}
                         />
                         <Area
@@ -138,7 +141,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             stroke="var(--accent-EgyebKiadas)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorEgyebKiadas)"
+                            //fill="url(#colorEgyebKiadas)"
+                            fill="#EF4444"
                             activeDot={{ r: 8, fill: 'var(--accent-EgyebKiadas)', stroke: '#7F1D1D', strokeWidth: 2 }}
                         />
                                           
