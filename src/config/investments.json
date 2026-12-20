@@ -14,6 +14,13 @@
         "desc": "KAP Külterületi utak fejlesztése pályázat megvalósítása (09 és 017 hrsz.)"
     },
     {
+        "icon": "Construction",
+        "colorRef": "elsodleges",
+        "title": "Járdaépítés folytatása",
+        "amount": "15 millió Ft",
+        "desc": "A fő utca melletti járdaszakasz továbbépítése, befejezése."
+    },
+    {
         "icon": "Smile",
         "colorRef": "masodlagos",
         "title": "Kisdörgicsei kút",
