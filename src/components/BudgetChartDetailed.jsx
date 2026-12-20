@@ -33,7 +33,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
         Egyenleg: item.balance,
         isPlan: item.isPlan,
         year: item.year,
-        Inflacio : item.InflacioKummulalt
+        //Inflacio : item.InflacioKummulalt
     }));
 
     return (
