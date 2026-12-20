@@ -103,7 +103,7 @@ export const fetchAndParseData = async () => {
             const kiadFelhalmozasiEgyeb     = kiadRow[12];  // M: Felhalmozási - Egyéb
             const kiadDologiKozuzemi        = kiadRow[13];  // N: Dologi - közüzemi
             const kiadDologiFenntartasi     = kiadRow[14];  // O: Dologi - fenntartási
-            const InflacioEves           = kiadRow[15];  // P: Infláció (éves)
+            const InflacioEves              = kiadRow[15];  // P: Infláció (éves)
             const InflacioKummulalt         = kiadRow[16];  // Q: Infláció (kummulált)
 
             results.push({
