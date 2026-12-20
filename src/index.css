@@ -19,6 +19,13 @@
   --accent-expense: #ef4444;
   --accent-expense-glow: rgba(239, 68, 68, 0.3);
 
+  /* ... */
+  --accent-DologiKozuzemi: #ef4444;
+  --accent-DologiFenntartasi: #ef4444;
+  --accent-PenzbeniJuttatas: #ef4444;
+  --accent-EgyebKiadas: #ef4444;
+  --accent-SzemelyiJellegu: #ef4444;
+
   /* Primary branding */
   --brand-primary: #034E81;
   --brand-primary-glow: rgba(3, 78, 129, 0.4);
