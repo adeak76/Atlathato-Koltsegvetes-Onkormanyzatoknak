@@ -59,8 +59,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                                 <stop offset="95%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0} />
                             </linearGradient>
                             <linearGradient id="colorKiad" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="5%" stopColor="var(--accent-expense)" stopOpacity={0.8} />
-                                <stop offset="95%" stopColor="var(--accent-expense)" stopOpacity={0} />
+                                <stop offset="5%" stopColor="var(--accent-DologiFenntartasi)" stopOpacity={0.8} />
+                                <stop offset="95%" stopColor="var(--accent-DologiFenntartasi)" stopOpacity={0} />
                             </linearGradient>
                         </defs>
                         <CartesianGrid strokeDasharray="3 3" stroke="rgba(0,0,0,0.08)" vertical={false} />
@@ -93,11 +93,11 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Dologi (fenntartási)"
-                            stroke="var(--accent-expense)"
+                            stroke="var(--accent-DologiFenntartasi)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorKiad)"
-                            activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
+                            fill="url(#colorDologiFenntartasi)"
+                            activeDot={{ r: 8, fill: 'var(--accent-DologiFenntartasi)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                                           
                     </AreaChart>
