@@ -7,7 +7,7 @@
         "desc": "A faluház belső felújítása, energetikai korszerűsítése."
     },
     {
-        "icon": "Road",
+        "icon": "Construction",
         "colorRef": "harmadlagos",
         "title": "Külterületi utak fejlesztése",
         "amount": "46 millió Ft",
@@ -21,7 +21,7 @@
         "desc": "A főút mellett haladó járda továbbépítése, befejezése."
     },
     {
-        "icon": "Smile",
+        "icon": "Faucet",
         "colorRef": "masodlagos",
         "title": "Kisdörgicsei kút",
         "amount": "Tervezési fázis (60 millió)",
