@@ -2,6 +2,8 @@ import React from 'react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from 'recharts';
 import config from '../config/config.json';
 
+//const COLORS_EXPENSE = ['#F87171', '#EF4444', '#DC2626', '#B91C1C', '#7F1D1D'];
+
 const CustomTooltip = ({ active, payload, label }) => {
     if (active && payload && payload.length) {
         const data = payload[0].payload;
@@ -55,8 +57,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                     >
                         <defs>
                             <linearGradient id="colorDologiKozuzemi" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="5%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0.8} />
-                                <stop offset="95%" stopColor="var(--accent-DologiKozuzemi)" stopOpacity={0} />
+                                <stop offset="5%" stopColor={#F87171} stopOpacity={0.8} />
+                                <stop offset="95%" stopColor={#F87171} stopOpacity={0} />
                             </linearGradient>
                             <linearGradient id="colorDologiFenntartasi" x1="0" y1="0" x2="0" y2="1">
                                 <stop offset="5%" stopColor="var(--accent-DologiFenntartasi)" stopOpacity={0.8} />
