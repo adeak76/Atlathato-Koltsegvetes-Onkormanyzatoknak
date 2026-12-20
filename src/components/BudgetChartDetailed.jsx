@@ -99,6 +99,33 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             fill="url(#colorKiad)"
                             activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
+                        <Area
+                            type="monotone"
+                            dataKey="Személyi jellegű"
+                            stroke="var(--accent-szemelyi)"
+                            strokeWidth={3}
+                            fillOpacity={1}
+                            fill="url(#colorBev)"
+                            activeDot={{ r: 8, fill: 'var(--accent-szemelyi)', stroke: '#ffffff', strokeWidth: 2 }}
+                        />
+                        <Area
+                            type="monotone"
+                            dataKey="Pénzbeni juttatás"
+                            stroke="var(--accent-penzbenijuttatas)"
+                            strokeWidth={3}
+                            fillOpacity={1}
+                            fill="url(#colorBev)"
+                            activeDot={{ r: 8, fill: 'var(--accent-penzbenijuttatas)', stroke: '#ffffff', strokeWidth: 2 }}
+                        />
+                        <Area
+                            type="monotone"
+                            dataKey="Egyéb kiadás"
+                            stroke="var(--accent-egyebkiadas)"
+                            strokeWidth={3}
+                            fillOpacity={1}
+                            fill="url(#colorBev)"
+                            activeDot={{ r: 8, fill: 'var(--accent-egyebkiadas)', stroke: '#ffffff', strokeWidth: 2 }}
+                        />
                                                 
                     </AreaChart>
                 </ResponsiveContainer>
