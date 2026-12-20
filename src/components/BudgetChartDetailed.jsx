@@ -28,7 +28,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
     // Map data to display format
     const chartData = data.map(item => ({
         name: item.year.toString(),
-        //"Személyi jellegű": item.expense.szemelyi + item.expenes.jarulek + item.expense.KOH,
+        "Személyi jellegű": item.expense.szemelyi + item.expenes.jarulek + item.expense.KOH,
         "Dologi (közüzemi)": item.expense.DologiKozuzemi,
         "Dologi (fenntartási)": item.expense.DologiFenntartasi,
         "Pénzbeni juttatás": item.expense.penzbeni,
@@ -93,6 +93,15 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Tooltip content={<CustomTooltip />} cursor={{ stroke: 'rgba(0,0,0,0.15)', strokeWidth: 1, strokeDasharray: '5 5' }} />
                         <ReferenceLine x={(config.alapEv - 1).toString()} stroke="var(--brand-primary)" strokeDasharray="3 3" label={{ position: 'top', value: 'Tény → Terv', fill: 'var(--brand-primary)', fontSize: 12 }} />
 
+                        <Area
+                            type="monotone"
+                            dataKey="Személyi jellegű"
+                            stroke="var(--accent-SzemelyiJellegu)"
+                            strokeWidth={3}
+                            fillOpacity={1}
+                            fill="url(#colorSzemelyiJellegu)"
+                            activeDot={{ r: 8, fill: 'var(--accent-SzemelyiJellegu)', stroke: '#ffffff', strokeWidth: 2 }}
+                        />
                         <Area
                             type="monotone"
                             dataKey="Dologi (közüzemi)"
