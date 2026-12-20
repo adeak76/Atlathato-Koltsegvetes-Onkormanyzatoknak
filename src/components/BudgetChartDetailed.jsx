@@ -98,11 +98,11 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Személyi jellegű"
-                            //stroke="var(--accent-SzemelyiJellegu)"
-                            stroke="#F87171"
+                            stroke="var(--accent-SzemelyiJellegu)"
                             strokeWidth={3}
                             fillOpacity={1}
-                            fill="url(#colorSzemelyiJellegu)"
+                            //fill="url(#colorSzemelyiJellegu)"
+                            fill="#F87171"
                             activeDot={{ r: 8, fill: 'var(--accent-SzemelyiJellegu)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
