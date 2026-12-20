@@ -13,22 +13,22 @@ const parseValue = (val) => {
  * Excel struktúra (mindkét fájl):
  *
  * bevetel.xlsx — munkalap: "Alaptábla I."
- * ┌──────┬────────────────┬──────────────────┬─────────────┬──────────────┬─────────────┬──────────┬─────────────┬──────────────────────┬───────────────────────┐
- * │  Év  │ Összes bevétel │ Állami támogatás │ Közhatalmi  │ Iparűzési    │ Építményadó │ Telekadó │ Működési    │ Átvett pénzeszközök  │ Idegenforgalmi adó    │
- * │  (A) │     (B)        │      (C)         │    (D)      │    (E)       │    (F)      │   (G)    │    (H)      │        (I)           │         (J)           │
- * ├──────┼────────────────┼──────────────────┼─────────────┼──────────────┼─────────────┼──────────┼─────────────┼──────────────────────┼───────────────────────┤
+ * ┌──────┬────────────────┬──────────────────┬─────────────┬──────────────┬─────────────┬──────────┬─────────────┬──────────────────────┬────────────────────────────────────────────────────────────────────────────────┐
+ * │  Év  │ Összes bevétel │ Állami támogatás │ Közhatalmi  │ Iparűzési    │ Építményadó │ Telekadó │ Működési    │ Átvett pénzeszközök  │ Idegenforgalmi adó    │ Felhalmozási │ Felh-ÁHT │ Vagyoneladás │ Felh-ÁtvettPE │
+ * │  (A) │     (B)        │      (C)         │    (D)      │    (E)       │    (F)      │   (G)    │    (H)      │        (I)           │         (J)           │      (K)     │    (L)   │     (M)      │     (N)       │
+ * ├──────┼────────────────┼──────────────────┼─────────────┼──────────────┼─────────────┼──────────┼─────────────┼──────────────────────┼────────────────────────────────────────────────────────────────────────────────┤
  * │ 2019 │    ...         │     ...          │    ...      │    ...       │    ...      │   ...    │    ...      │        ...           │           ...         │
  * │ 2026 │    ...         │     ...          │    ...      │    ...       │    ...      │   ...    │    ...      │        ...           │           ...         │
- * └──────┴────────────────┴──────────────────┴─────────────┴──────────────┴─────────────┴──────────┴─────────────┴──────────────────────┴───────────────────────┘
+ * └──────┴────────────────┴──────────────────┴─────────────┴──────────────┴─────────────┴──────────┴─────────────┴──────────────────────┴────────────────────────────────────────────────────────────────────────────────┘
  *
  * kiadas.xlsx — munkalap: "II. Alaptábla"
- * ┌──────┬────────────────┬─────────────┬──────────┬─────────┬────────────┬──────────┬──────────────────────────┬────────────────────────┐
- * │  Év  │ Összes kiadás  │ Személyi    │ Járulék  │ Dologi  │ Pénzbeni   │  Egyéb   │ Szolidaritási hozzájár.  │ Közös Önk. Hivatal     │   
- * │  (A) │     (B)        │    (C)      │   (D)    │   (E)   │    (F)     │   (G)    │          (H)             │        (I)             │
- * ├──────┼────────────────┼─────────────┼──────────┼─────────┼────────────┼──────────┼──────────────────────────┼────────────────────────┤
+ * ┌──────┬────────────────┬─────────────┬──────────┬─────────┬────────────┬──────────┬──────────────────────────┬────────────────────────┬──────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ * │  Év  │ Összes kiadás  │ Személyi    │ Járulék  │ Dologi  │ Pénzbeni   │  Egyéb   │ Szolidaritási hozzájár.  │ Közös Önk. Hivatal     │ Felhalmozási │ Beruházások │ Felújítások │ Felh-Egyéb │ Dologi-közüzemi │ Dologi-fenntartási │ Infláció-éves │ Infláció-kummulált │
+ * │  (A) │     (B)        │    (C)      │   (D)    │   (E)   │    (F)     │   (G)    │          (H)             │        (I)             │     (J)      │     (K)     │    (L)      │      (M)   │      (N)        │      (O)           │        (P)    │         (Q)        │
+ * ├──────┼────────────────┼─────────────┼──────────┼─────────┼────────────┼──────────┼──────────────────────────┼────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
  * │ 2019 │    ...         │    ...      │   ...    │   ...   │    ...     │   ...    │          ...             │        ...             │
  * │ 2026 │    ...         │    ...      │   ...    │   ...   │    ...     │   ...    │          ...             │        ...             │
- * └──────┴────────────────┴─────────────┴──────────┴─────────┴────────────┴──────────┴──────────────────────────┴────────────────────────┘
+ * └──────┴────────────────┴─────────────┴──────────┴─────────┴────────────┴──────────┴──────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
  *
  * Az első sor fejléc. Az adatsorok A oszlopában az évszám áll.
  * A legutolsó év (config.alapEv) automatikusan "Terv"-ként jelenik meg.
@@ -74,15 +74,19 @@ export const fetchAndParseData = async () => {
             const isPlan = year === config.alapEv;
 
             // Bevételek — egyszerű, egymás utáni oszlopok (B-tól I-ig)
-            const bevO     = bevRow[1];  // B: Összes bevétel
-            const bevAllam = bevRow[2];  // C: Állami támogatás
-            const bevK     = bevRow[3];  // D: Közhatalmi bevétel
-            const bevIpa   = bevRow[4];  // E: Iparűzési adó
-            const bevEpit  = bevRow[5];  // F: Építményadó
-            const bevTelek = bevRow[6];  // G: Telekadó
-            const bevM     = bevRow[7];  // H: Működési bevétel
-            const bevA     = bevRow[8];  // I: Átvett pénzeszközök
-            const bevIfa   = bevRow[9];  // J: Iparűzési adó
+            const bevO              = bevRow[1];  // B: Összes bevétel
+            const bevAllam          = bevRow[2];  // C: Állami támogatás
+            const bevK              = bevRow[3];  // D: Közhatalmi bevétel
+            const bevIpa            = bevRow[4];  // E: Iparűzési adó
+            const bevEpit           = bevRow[5];  // F: Építményadó
+            const bevTelek          = bevRow[6];  // G: Telekadó
+            const bevM              = bevRow[7];  // H: Működési bevétel
+            const bevA              = bevRow[8];  // I: Működési átvett pénzeszközök
+            const bevIfa            = bevRow[9];  // J: Iparűzési adó
+            const bevFelhSzum       = bevRow[10];  // K: Felhalmozási bevételek
+            const bevFelhAHT        = bevRow[11];  // L: Felhalmozási ÁHT-on belülről
+            const bevVagyonEladas   = bevRow[12];  // M: Saját vagyon értékesítése
+            const bevFelhAtvettPE   = bevRow[13];  // N: Felhalmozási átvett pénzeszközök
 
             // Kiadások — egyszerű, egymás utáni oszlopok (B-tól H-ig)
             const kiadO            = kiadRow[1];  // B: Összes kiadás
