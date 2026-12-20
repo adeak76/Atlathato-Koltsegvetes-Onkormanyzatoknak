@@ -88,7 +88,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-szemelyi)', stroke: '#ffffff', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
                         />   
                         <Area
                             type="monotone"
@@ -97,7 +97,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             strokeWidth={3}
                             fillOpacity={1}
                             fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-dologikozuzemi)', stroke: '#ffffff', strokeWidth: 2 }}
+                            activeDot={{ r: 8, fill: 'var(--accent-income)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
                         <Area
                             type="monotone"
