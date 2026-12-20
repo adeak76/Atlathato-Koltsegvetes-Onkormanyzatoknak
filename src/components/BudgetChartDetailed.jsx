@@ -2,8 +2,6 @@ import React from 'react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from 'recharts';
 import config from '../config/config.json';
 
-//const COLORS_EXPENSE = ['#F87171', '#EF4444', '#DC2626', '#B91C1C', '#7F1D1D'];
-
 const CustomTooltip = ({ active, payload, label }) => {
     if (active && payload && payload.length) {
         const data = payload[0].payload;
@@ -89,7 +87,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             tick={{ fill: 'var(--text-muted)' }}
                             tickLine={false}
                             axisLine={false}
-                            tickFormatter={(value) => `${(value / 1e6 - 5 * 1e6).toFixed(0)} millió`}
+                            tickFormatter={(value) => `${(value / 1e6).toFixed(0) - 5 * 1e6} millió`}
                             width={65}
                         />
                         <Tooltip content={<CustomTooltip />} cursor={{ stroke: 'rgba(0,0,0,0.15)', strokeWidth: 1, strokeDasharray: '5 5' }} />
