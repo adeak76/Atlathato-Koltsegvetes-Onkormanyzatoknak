@@ -98,7 +98,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Személyi jellegű"
-                            stroke="var(--accent-SzemelyiJellegu)"
+                            //stroke="var(--accent-SzemelyiJellegu)"
+                            stroke="#000000"
                             strokeWidth={3}
                             fillOpacity={1}
                             //fill="url(#colorSzemelyiJellegu)"
@@ -108,7 +109,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Dologi (közüzemi)"
-                            stroke="var(--accent-DologiKozuzemi)"
+                            //stroke="var(--accent-DologiKozuzemi)"
+                            stroke="#000000"
                             strokeWidth={3}
                             fillOpacity={1}
                             //fill="url(#colorDologiKozuzemi)"
@@ -118,7 +120,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Dologi (fenntartási)"
-                            stroke="var(--accent-DologiFenntartasi)"
+                            //stroke="var(--accent-DologiFenntartasi)"
+                            stroke="#000000"
                             strokeWidth={3}
                             fillOpacity={1}
                             //fill="url(#colorDologiFenntartasi)"
@@ -128,7 +131,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Pénzbeni juttatás"
-                            stroke="var(--accent-PenzbeniJuttatas)"
+                            //stroke="var(--accent-PenzbeniJuttatas)"
+                            stroke="#000000"
                             strokeWidth={3}
                             fillOpacity={1}
                             //fill="url(#colorPenzbeniJuttatas)"
@@ -138,7 +142,8 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                         <Area
                             type="monotone"
                             dataKey="Egyéb kiadás"
-                            stroke="var(--accent-EgyebKiadas)"
+                            //stroke="var(--accent-EgyebKiadas)"
+                            stroke="#000000"
                             strokeWidth={3}
                             fillOpacity={1}
                             //fill="url(#colorEgyebKiadas)"
