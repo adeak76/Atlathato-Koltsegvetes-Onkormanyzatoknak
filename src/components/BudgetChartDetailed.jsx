@@ -33,7 +33,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
         Egyenleg: item.balance,
         isPlan: item.isPlan,
         year: item.year,
-        "Infláció" : item.InflacioKummulalt
+        //"Infláció" : item.InflacioKummulalt
     }));
 
     return (
@@ -96,15 +96,15 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
                             fill="url(#colorKiad)"
                             activeDot={{ r: 8, fill: 'var(--accent-expense)', stroke: '#ffffff', strokeWidth: 2 }}
                         />
-                        <Area
-                            type="monotone"
-                            dataKey="Infláció"
-                            stroke="var(--accent-inflacio)"
-                            strokeWidth={3}
-                            fillOpacity={1}
-                            fill="url(#colorBev)"
-                            activeDot={{ r: 8, fill: 'var(--accent-inflacio)', stroke: '#ffffff', strokeWidth: 2 }}
-                        />
+                        //<Area
+                        //    type="monotone"
+                        //    dataKey="Infláció"
+                        //    stroke="var(--accent-inflacio)"
+                        //    strokeWidth={3}
+                        //    fillOpacity={1}
+                        //    fill="url(#colorBev)"
+                        //    activeDot={{ r: 8, fill: 'var(--accent-inflacio)', stroke: '#ffffff', strokeWidth: 2 }}
+                        ///>
                     </AreaChart>
                 </ResponsiveContainer>
             </div>
