@@ -43,7 +43,7 @@ export default function BudgetChartDetailed({ data, onYearClick, selectedYear })
 
     return (
         <div className="glass-panel" style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem', height: '400px' }}>
-            <h3 style={{ fontSize: '1.2rem', color: 'var(--text-muted)', margin: 0 }}>Működési Költségvetési Kiadások Trendje (Éves Bontás)</h3>
+            <h3 style={{ fontSize: '1.2rem', color: 'var(--text-muted)', margin: 0 }}>Működési Kiadások Trendje (Éves Bontás)</h3>
             <div style={{ flex: 1, minHeight: 0 }}>
                 <ResponsiveContainer width="100%" height="100%">
                     <AreaChart
